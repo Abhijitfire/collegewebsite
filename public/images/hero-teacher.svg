@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#F7F5EF"/>
+  <rect x="0" y="640" width="1200" height="260" fill="#E6E3DA"/>
+  <rect x="150" y="230" width="900" height="410" rx="8" fill="#FFFFFF" stroke="#1B365D" stroke-width="4"/>
+  <polygon points="120,230 600,110 1080,230" fill="#1B365D"/>
+  <text x="600" y="295" text-anchor="middle" fill="#1B365D" font-family="Georgia, serif" font-size="28" font-weight="bold">DOOARS TEACHER EDUCATION COLLEGE</text>
+  <rect x="230" y="350" width="150" height="190" rx="4" fill="#F7F5EF" stroke="#C4A56A" stroke-width="2"/>
+  <rect x="425" y="350" width="150" height="190" rx="4" fill="#F7F5EF" stroke="#C4A56A" stroke-width="2"/>
+  <rect x="625" y="350" width="150" height="190" rx="4" fill="#F7F5EF" stroke="#C4A56A" stroke-width="2"/>
+  <rect x="820" y="350" width="150" height="190" rx="4" fill="#F7F5EF" stroke="#C4A56A" stroke-width="2"/>
+  <rect x="520" y="560" width="160" height="80" fill="#1B365D"/>
+</svg>

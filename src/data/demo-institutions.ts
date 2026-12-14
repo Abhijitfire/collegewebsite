@@ -29,8 +29,7 @@ export const DEMO_INSTITUTIONS: Institution[] = [
     email: "admissions@nbna-demo.campusconnect.in",
     officeHours: "Monday – Saturday, 9:30 AM – 4:30 PM",
     logoText: "NB",
-    heroImage:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80",
+    heroImage: "/images/hero-nursing.svg",
     heroHeadline: "Preparing Skilled, Compassionate Nursing Professionals",
     heroSubheadline:
       "Structured clinical rotations, dedicated simulation laboratories, and attentive faculty mentorship in the heart of North Bengal.",
@@ -112,8 +111,7 @@ export const DEMO_INSTITUTIONS: Institution[] = [
     email: "office@dtec-demo.campusconnect.in",
     officeHours: "Monday – Saturday, 10:00 AM – 4:00 PM",
     logoText: "DT",
-    heroImage:
-      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80",
+    heroImage: "/images/hero-teacher.svg",
     heroHeadline: "Cultivating Thoughtful Educators & Pedagogical Leaders",
     heroSubheadline:
       "Comprehensive B.Ed. and D.El.Ed. programmes combining educational theory, micro-teaching labs, and supervised school internships.",
@@ -190,8 +188,7 @@ export const DEMO_INSTITUTIONS: Institution[] = [
     email: "admissions@hpc-demo.campusconnect.in",
     officeHours: "Monday – Friday, 9:30 AM – 4:30 PM",
     logoText: "HP",
-    heroImage:
-      "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=80",
+    heroImage: "/images/hero-general.svg",
     heroHeadline: "Modern Undergraduate & Career-Focused Education",
     heroSubheadline:
       "Empowering students across Commerce, Computer Applications, and Hospitality with strong academic foundations and practical skills.",

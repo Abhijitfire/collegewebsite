@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#F7F5EF"/>
+  <rect x="0" y="640" width="1200" height="260" fill="#E8E4D9"/>
+  <rect x="160" y="220" width="880" height="420" rx="8" fill="#FFFFFF" stroke="#164B3B" stroke-width="4"/>
+  <rect x="200" y="260" width="800" height="80" fill="#164B3B"/>
+  <text x="600" y="310" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="28" font-weight="bold">NORTH BENGAL NURSING ACADEMY</text>
+  <rect x="240" y="380" width="140" height="160" rx="4" fill="#F7F5EF" stroke="#C4A56A" stroke-width="2"/>
+  <rect x="420" y="380" width="140" height="160" rx="4" fill="#F7F5EF" stroke="#C4A56A" stroke-width="2"/>
+  <rect x="640" y="380" width="140" height="160" rx="4" fill="#F7F5EF" stroke="#C4A56A" stroke-width="2"/>
+  <rect x="820" y="380" width="140" height="160" rx="4" fill="#F7F5EF" stroke="#C4A56A" stroke-width="2"/>
+  <circle cx="600" cy="150" r="46" fill="#164B3B"/>
+  <path d="M582 150 H618 M600 132 V168" stroke="#C4A56A" stroke-width="8" stroke-linecap="round"/>
+</svg>
