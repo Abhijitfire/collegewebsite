@@ -34,10 +34,6 @@ export function TenantNavbar({ institution }: TenantNavbarProps) {
       {/* Demo Preview Banner */}
       <div className="bg-foreground text-white text-center px-4 py-1.5 text-xs font-medium tracking-wide">
         {institution.demoLabel} •{" "}
-        <Link href="/" className="underline hover:text-accent">
-          Switch Demo
-        </Link>{" "}
-        •{" "}
         <Link href={`${base}/admin`} className="underline hover:text-accent">
           Admin Dashboard
         </Link>
